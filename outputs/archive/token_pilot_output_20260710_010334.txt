@@ -1,0 +1,113 @@
+TOKEN PILOT — PROJECT REQUIREMENTS OUTPUT
+==================================================
+Generated: 2026-07-10 01:03:34
+
+PROJECT IDEA
+--------------------------------------------------
+bakery website
+
+INPUT SLIDERS
+--------------------------------------------------
+Cost (0-5):            2
+Tone (0-5):             2
+Media Richness (0-5):   2
+
+FINAL SUMMARY
+--------------------------------------------------
+# Project Overview
+Build a small bakery website that supports online ordering with card payments and in-store pickup (customers select pickup date/time slots). The site will be modestly visual (media richness 2) and use a lightly playful tone (tone 2). Cost level is 2 — keep the solution budget-conscious by using an off‑the‑shelf e‑commerce platform or a simple CMS + e‑commerce plugin and minimal custom development.
+
+# Core Goals
+- Let customers view the bakery offering and place paid orders for pickup.
+- Provide pickup date/time slot selection at checkout.
+- Make management easy for bakery staff (add/edit 4 product types, set variants, manage orders & pickup slots).
+- Mobile-first, accessible, and fast with modest visuals (product photos + simple UI).
+
+# Key Features
+1. E‑commerce & Checkout
+   - Product catalog with 4 distinct products (client indicated variants exist — see assumptions below).
+   - Product variants (sizes, flavors, personalization) supported per product.
+   - Cart + streamlined checkout with required fields: customer name, phone, email, pickup date & time slot, order notes.
+   - Payment processing: card payments (recommend Stripe, Square, or Shopify Payments depending on platform).
+   - Order confirmation by email (and optional SMS if desired later).
+
+2. Pickup Scheduling
+   - Pickup-only flow (no delivery/shipping).
+   - Customers choose a pickup date and selectable time slots at checkout.
+   - Admin interface to configure pickup hours, slot length, max orders per slot, blackout dates.
+   - Orders visible in an admin order queue with pickup time prominently shown.
+   - Optionally export order list or sync with Google Calendar / POS.
+
+3. Product Management & Inventory
+   - Admin can create the four products, set variants (size/flavor/personalization), prices for each variant.
+   - Simple inventory tracking (optional) or mark items as sold out.
+   - Option for preorder items or lead time (e.g., require 24h notice for custom cakes).
+
+4. Basic Marketing & Info Pages
+   - Home page with hero image, short welcome and hours.
+   - Menu / Shop page listing the 4 products.
+   - Product detail pages with photos, description, variant selectors, add-to-cart.
+   - About, Contact (phone, map), and Pickup Policy / FAQ pages.
+   - Optional blog/news or special offers section (simple).
+
+5. Admin & Operations
+   - Order management dashboard with filters (new, ready, picked up).
+   - Email order notifications to staff; printable order tickets/packing slips.
+   - Settings for pickup capacity per slot, holiday closures, and cutoff times.
+   - Customer database export (CSV) for records/marketing.
+
+# Platform & Tech Recommendations (budget-conscious)
+- Option A (lowest dev time / cost): Square Online or Shopify Basic
+  - Pros: Fast to launch, integrated payments, plugins/apps available for pickup scheduling.
+  - Cons: Monthly fees + possible app fees.
+- Option B (low cost, self-hosted): WordPress + WooCommerce + a booking/pickup plugin + Stripe
+  - Pros: Lower monthly hosting cost, flexible.
+  - Cons: Slightly more setup and maintenance.
+- Use templates/themes optimized for food/retail to save design time.
+- Host: Managed hosting (Netlify/Vercel for static sites + Stripe Checkout if going headless) or standard WP hosting if WooCommerce.
+
+# Payments & Legal
+- Use Stripe or Square for card payments (PCI handled by provider).
+- Capture required sales tax at checkout based on local tax rules — clarify tax settings prior to launch.
+- Include checkout terms (refund/cancellation policy) and privacy notice.
+
+# UX & Visuals
+- Tone: light, slightly playful — friendly microcopy (e.g., “Pick a sweet time to pick up!”) but not overly whimsical.
+- Visuals: modest — one hero image, product photos (one per product + variant where relevant), simple icons for pickup/returns.
+- Mobile-first responsive layout, accessible form controls, and clear CTAs (Shop, Order, Pickup).
+- Minimal imagery to match media richness level 2; prioritize quality product photos over excessive bells.
+
+# Deliverables
+- Fully functioning site with:
+  - Home, Shop, Product pages, Checkout with pickup slots, About, Contact, Pickup Policy.
+  - Admin configured with 4 product listings and basic training documentation.
+  - Payment gateway integrated and test transactions validated.
+  - Basic SEO setup (meta titles, descriptions) and Google Maps on Contact page.
+- Handoff materials: admin user guide (short), credentials list, recommended next steps.
+
+# Timeline (estimate for Cost level 2)
+- Platform selection & discovery: 2–3 days
+- Design + template setup: 3–5 days
+- Product entry (4 products + variants) and pickup slot config: 1–2 days
+- Payments + testing + launch: 2–3 days
+- Total: ~2–3 weeks (depends on content readiness and platform choice)
+
+# Cost Guidance (relative to given Cost level 2)
+- Prefer template-based build to stay within budget.
+- Expect modest platform monthly fees (Shopify/Square) or small hosting cost (WP).
+- Avoid heavy custom coding; use plugins/apps for pickup scheduling & payments.
+
+# Assumptions & Open Items (to finalize after launch if needed)
+- You will provide product names, descriptions, prices, and photos for 4 products.
+- Variants exist, but exact types/quantities per product were not specified — plan assumes each product will have at least one variant (size or flavor) and one may have personalization; final variant details needed to finalize product pages and pricing.
+- Single pickup location and single timezone (if you have multiple locations/timezones, scope increases).
+- Pickup hours, slot length, and max orders per slot are not yet defined.
+- Sales tax rules and business/legal content (refund policy, allergens) to be provided.
+
+# Next Practical Steps (recommended)
+- Decide platform (Shopify/Square vs WooCommerce). I recommend Square Online or Shopify Basic for fastest, lowest-risk launch.
+- Provide product details (names, prices, available variants, photos) and pickup hours/slot rules.
+- Provide branding basics (logo, primary color) or approve a simple template color scheme.
+- Confirm payment provider preference (Stripe, Square, Shopify Payments).
+
+This plan is optimized for a quick, low-cost launch that supports paid pickup orders and pickup time slot selection while keeping visuals and scope modest.

@@ -1,0 +1,147 @@
+TOKEN PILOT — PROJECT REQUIREMENTS OUTPUT
+==================================================
+Generated: 2026-07-09 18:29:13
+
+PROJECT IDEA
+--------------------------------------------------
+create a shopping website for shoes
+
+INPUT SLIDERS
+--------------------------------------------------
+Cost (0-5):            1
+Tone (0-5):             1
+Media Richness (0-5):   2
+
+FINAL SUMMARY
+--------------------------------------------------
+# Project overview
+Build a low-cost, single-brand direct-to-consumer e-commerce website for shoes, targeted at customers in India. The site will present ~500 distinct shoe SKUs with full size and color variants, operate on a dropshipping fulfillment model, and emphasize a clean, straightforward shopping experience with modest visual elements (product photos and simple banners). Tone: formal and professional.
+
+# Core goals
+- Launch a functional, mobile-responsive storefront that supports 500 SKUs with variant management and reliable ordering.
+- Keep development and operating costs low while ensuring secure checkout and smooth dropship order routing.
+- Support INR payments and India-specific logistics, taxes (GST), and returns handling.
+- Provide a manageable admin experience for product/catalog management, order monitoring, and supplier communications.
+
+# Constraints and preferences
+- Cost level: 1 (budget-conscious choices preferred).
+- Tone: 1 (formal, professional copy and UI).
+- Media richness: 2 (text-forward with product photography; minimal video or heavy visuals).
+- Market: India only.
+- Fulfillment: Dropshipping (orders forwarded to suppliers for fulfillment).
+
+# Recommended technology approach
+Primary recommendation for lowest total cost and fastest time-to-market:
+- Platform: WooCommerce on WordPress (self-hosted) OR Shopify Basic if you prefer simpler maintenance at predictable monthly cost.
+  - WooCommerce pros: lower recurring hosting costs, flexible plugins, easier to avoid higher SaaS fees.
+  - Shopify Basic pros: simpler setup, built-in PCI compliance, fewer maintenance responsibilities (higher monthly fee).
+- Hosting (if WooCommerce): entry-level managed cloud or shared hosting with good uptime and CDN (example: Hostinger, SiteGround, or a low-cost DigitalOcean/Cloudways plan).
+- Theme: lightweight, responsive WooCommerce theme or Shopify theme optimized for product catalogs.
+- Front-end: responsive design, clean product grid and product detail pages.
+- Back-end: WooCommerce product/variation management for the 500 SKUs.
+- Integrations: Payment gateway (Razorpay / PayU / Paytm) for INR payments; logistics aggregator (Shiprocket / Delhivery / Ecom Express) for tracking and shipping updates; automation tools (Zapier / Make) to forward dropship orders to suppliers where direct API/integration is not available.
+
+# Key features and requirements
+Storefront & UX
+- Homepage with a concise brand message, hero banner (single image), and featured categories.
+- Category pages with filters (size, color, price range, gender, type) and sorting (popularity, price).
+- Product detail pages that support multiple size and color variants, SKU mapping, price, stock status (synchronized with dropshipper or shown as “available/short lead time”).
+- High-quality product images (3–5 images per SKU recommended); no requirement for video for initial launch.
+- Size guide modal and shoe fit guidance (text + charts).
+- Search with autocomplete and synonym support for common shoe terms.
+- Customer account creation (optional) and guest checkout.
+
+Checkout & payments
+- One-page or simplified checkout flow optimized for mobile.
+- Support INR currency only.
+- Integrate with Indian payment gateway(s): Razorpay recommended for ease of use and low rates; fallback options: PayU, Paytm.
+- Basic abandoned-cart email recovery.
+
+Dropshipping and order flow
+- Order routing automation: upon customer checkout, order details must be forwarded to the dropship supplier(s) via one of:
+  - Direct API (if suppliers support it), or
+  - Automated emails with standardized CSV/PDF, or
+  - Zapier/Make workflow to post orders to supplier portal.
+- Tracking number capture and automatic update to customer via email/SMS and in customer account.
+- Supplier SKU mapping and vendor field on each product for routing.
+- Support partial shipments and backorder flags where supplier lead times cause delays.
+
+Inventory & catalog management
+- Master catalog of 500 SKUs with variant-level attributes (size, color, SKU code, vendor supplier ID).
+- Mechanism to mark items as “available” or “temporarily out of stock” if supplier cannot fulfill.
+- CSV import/export for bulk catalog updates and supplier feeds.
+
+Shipping, tax & returns
+- Shipping rules integrated with logistics aggregator (flat rate, weight-based, or zone-based).
+- GST handling: calculate tax inclusive/exclusive per Indian GST rules; capture GSTIN on B2B invoices if needed.
+- Clear returns policy and a procedure to inform suppliers of returned items and process refunds/returns (dropshipping returns workflow documented).
+
+Content & visual assets
+- Minimal visual richness: product photography (3 images per SKU), simple hero imagery, brand logo and color palette, textual product descriptions and size guidance.
+- Product copy: formal, benefit-driven descriptions, consistent attribute fields (materials, fit, care instructions).
+- Required legal pages: Terms & Conditions, Privacy Policy, Shipping & Returns, FAQs, Contact page.
+
+Admin, analytics & reporting
+- Admin dashboard: orders, customers, product catalog, supplier order status, returns.
+- Basic analytics: Google Analytics 4, e-commerce tracking, conversion funnels.
+- Monthly sales and order fulfillment reports; stock/availability sync logs.
+
+Security & compliance
+- SSL certificate for the site.
+- PCI-compliant payment processing (handled by gateway).
+- Data privacy compliance per Indian regulations and GDPR awareness if any EU customers (not required for India-only).
+
+# Integrations (suggested)
+- Payment gateway: Razorpay (primary), PayU/Paytm (optional).
+- Logistics/shipping aggregator: Shiprocket / Delhivery / Ecom Express (whichever offers easiest onboarding with dropship tracking in India).
+- Automation: Zapier or Make (for connecting orders to supplier email/API).
+- Email service: Mailchimp or SendGrid for transactional and marketing emails.
+- Analytics: Google Analytics 4 & Google Search Console.
+
+# Deliverables
+- Fully functional responsive store with 500 SKUs and variant handling.
+- Product import templates and CSV import that you can use to bulk upload.
+- Payment and shipping gateway integrations configured and tested in India.
+- Dropship automation configured for at least one supplier workflow (email/API/Zapier).
+- Admin training documentation (video or PDF) covering product uploads, order management, and supplier workflows.
+- Basic SEO setup, Google Analytics, and sitemap submission.
+- Launch checklist and post-launch support window (30 days) for critical fixes.
+
+# Acceptance criteria
+- Customers can view, select size/color, and purchase any of 500 SKUs with successful INR checkout.
+- Orders are automatically forwarded to supplier(s) and tracking is returned to the store within the agreed workflow.
+- Admin can upload/update products in bulk using CSV templates.
+- Pages load adequately on mobile (reasonable performance on a low-cost host).
+- Payment captures and refunds operate correctly in staging and live environments.
+
+# Phased timeline (budget-focused)
+Phase 1: Project setup & design (1–2 weeks)
+- Hosting, domain, SSL, theme selection, basic branding.
+Phase 2: Core development & product import (2–3 weeks)
+- Product model, variants, filters, search, checkout integration.
+Phase 3: Dropship automation & integrations (1–2 weeks)
+- Payment gateway, logistics aggregator, Zapier/Make workflows to supplier.
+Phase 4: QA, content population, training, launch (1 week)
+Total estimated calendar: 5–8 weeks.
+
+# Estimated cost (ballpark, low-cost)
+- One-time development & setup (budget): approximately $800–$2,500 (₹65,000–₹200,000) depending on hourly rates and whether you choose WooCommerce (lower recurring fees, slightly more setup) or Shopify Basic (higher monthly fee but simpler).
+- Monthly operating costs:
+  - Hosting: $5–$25 / month (if WooCommerce).
+  - Shopify Basic: ~$39 / month (if chosen).
+  - Payment gateway fees: per-transaction as per provider.
+  - Logistics aggregator subscription: variable.
+Plan for a small contingency (10–15%) for unforeseen supplier integration work.
+
+# Risks & mitigation
+- Supplier integration complexity: mitigate by prioritizing suppliers that offer simple CSV/email/API order intake and by building Zapier/Make automations.
+- Inventory accuracy: mitigate with frequent supplier syncs and clear “lead time” messaging on product pages.
+- Returns handling: define and document a clear returns SLA with suppliers before launch.
+
+# Next steps (recommended)
+- Confirm platform choice: WooCommerce (cost-minimizing) or Shopify Basic (simpler maintenance).
+- Identify and onboard 1–2 primary dropship suppliers and confirm their order intake method (API / CSV / email).
+- Prepare product data (images, descriptions, SKU mapping, supplier IDs) in CSV format for import.
+- Approve timeline and budget to begin development.
+
+If you want, I can convert this into a prioritized MVP checklist and a minimal vendor/integration shortlist ready for onboarding.

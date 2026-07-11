@@ -1,0 +1,21 @@
+TOKEN PILOT — CHAT LOG (PROMPT + FOLLOW-UP Q&A)
+==================================================
+Generated: 2026-07-10 01:08:47
+
+ORIGINAL PROMPT
+--------------------------------------------------
+bakery website
+
+FOLLOW-UP CONVERSATION
+--------------------------------------------------
+Q1: Do you need online ordering and payment (pickup/delivery) on the site, or should it be an informational/brochure website only?
+A1: pickup
+
+Q2: Should customers pay online at checkout or pay in-store when they pick up?
+A2: online
+
+Q3: Approximately how many distinct bakery items (SKUs) will you list on the site, and do you need inventory tracking for them or can items be listed as always available?
+A3: no
+
+Q4: Approximately how many distinct bakery items (SKUs) will you list on the site?
+A4: 4

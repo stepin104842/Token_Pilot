@@ -1,0 +1,127 @@
+TOKEN PILOT — PROJECT REQUIREMENTS OUTPUT
+==================================================
+Generated: 2026-07-10 01:35:25
+
+PROJECT IDEA
+--------------------------------------------------
+Generate a ecommerce 
+website for shoes
+
+INPUT SLIDERS
+--------------------------------------------------
+Cost (0-5):            3
+Tone (0-5):             4
+Media Richness (0-5):   5
+
+FINAL SUMMARY
+--------------------------------------------------
+# Project Overview
+Build a high‑visual, playful WooCommerce storefront for an 8‑SKU shoe line. You’ll provide all product images (studio + lifestyle), logo, brand colors/fonts and written product descriptions — no assets need to be generated. Target launch: 25 days. Cost tier: 3 (mid) — recommended approach: premium WooCommerce theme plus focused customizations rather than full bespoke design. Tone: upbeat/playful. Media richness: very visual (high emphasis on imagery, galleries, lookbook/hero visuals, product video support).
+
+# Goals & Success Metrics
+- Live ecommerce site on WooCommerce within 25 days.
+- All 8 SKUs published with images, correct variants, pricing, inventory.
+- Smooth, secure checkout integrated with at least one payment gateway (e.g., Stripe/PayPal).
+- Fast, mobile-optimized, visually rich pages (hero imagery, galleries, lookbook).
+- Measurable results: baseline analytics installed (GA4), email capture functioning, conversion tracking and performance monitoring.
+
+# Target Audience & Design Tone
+- Audience: direct‑to‑consumer shoe buyers who respond to lifestyle photography and clear product storytelling.
+- Tone: playful and friendly — use concise cheeky microcopy, fun CTAs, subtle animations.
+- Visual approach: large hero imagery, lifestyle galleries, carousel lookbook, product zoom/lightbox, prominent size guidance.
+
+# Scope of Work (what will be built)
+Core pages & features:
+- Homepage: hero carousel, featured products, lookbook/lifestyle strip, promo banners, email signup.
+- Category/Collection pages: filters (size, color, price), sort, grid with quick‑view.
+- Product pages (8 SKUs): image gallery + lightbox, zoom, size selector, color swatches, price, SKU, stock status, size chart modal, short friendly product copy (provided), reviews (stars), related products/upsells.
+- Cart & Checkout: one‑page or optimized multi‑step checkout, coupon entry, estimate shipping, guest checkout, account creation option.
+- Customer account: order history, address book.
+- Content pages: About, Contact, Shipping & Returns, Privacy & Terms, Size Guide, FAQ, Blog (optional).
+- Lookbook / Visual catalog page with lifestyle images and CTAs.
+- Header/Footer: persistent search, cart icon with count, newsletter signup, social links.
+- Search: site search (native WooCommerce or enhanced search plugin).
+- Performance & Image Optimization: responsive image sizes, lazy loading, CDN recommendations.
+- Accessibility & SEO basics: alt text (from provided assets), meta tags, product schema, clean URLs, sitemap.
+
+Optional but recommended (can be added if time/priority allows):
+- Wishlist, gift cards, subscription options (if applicable), Product video/360 viewer, Live chat, Instagram feed.
+
+# Technical Stack & Integrations
+- Platform: WordPress + WooCommerce (latest stable versions).
+- Theme: Premium WooCommerce theme (starter license purchased by client or included).
+- Hosting: Recommend managed WordPress hosting (e.g., WP Engine, Kinsta, or similar) with PHP 8.x, HTTPS/SSL.
+- Payment gateways: Stripe + PayPal (configure live/test keys).
+- Shipping: flat rates, table rates or integration with carriers (e.g., USPS, UPS) depending on rules provided.
+- Email: Mailchimp/SendGrid/SMTP for order emails + newsletter capture.
+- Analytics & Pixels: GA4 + Facebook/Meta Pixel + optional Google Tag Manager.
+- CDN & caching: Cloudflare (recommended) + WP cache plugin for performance.
+- Backups & security: scheduled backups, Wordfence or similar, SSL enforcement.
+
+# Client‑supplied Items (required)
+- High‑res product images (studio + lifestyle), logo, brand colors and fonts, and written product descriptions (confirmed provided).
+- Product data CSV or sheet with: SKU, title, price, sale price (if any), weight/dimensions, sizes & variants mapping, color names, inventory counts, shipping class, tax classification.
+- Hosting & domain access, WordPress admin access (or host account), payment gateway credentials (or test keys), Google Analytics account access, social & email provider credentials.
+
+# Deliverables
+- Staging site with full WooCommerce build and all 8 SKUs imported.
+- Responsive templates for homepage, category, product, cart/checkout, account, and content pages.
+- Connected payment gateway(s), email capture, analytics, and basic SEO.
+- Admin walkthrough + short documentation (how to add products, process orders, run promotions).
+- 7–14 day post‑launch bug fix support window (included).
+
+# Timeline (25 days — aggressive schedule)
+Day 1–3: Discovery & setup
+- Kickoff, confirm assets & access, purchase theme/license if needed, provision staging environment.
+
+Day 4–8: Design decisions & theme configuration
+- Select theme and page-builder approach.
+- Configure brand styles, header/footer, global typography/colors.
+- Approve homepage mockup and product template layout.
+
+Day 9–14: Template build & product import
+- Build category and product templates, gallery features, size chart modal, quick view.
+- Import all 8 SKUs (CSV/manual), map images and variants.
+- Configure shipping classes and tax placeholder settings.
+
+Day 15–19: Integrations & functionality
+- Connect payment gateways (test), email provider, Google Analytics, Facebook Pixel.
+- Configure coupons, shipping rules, emails, and basic SEO/meta for top pages.
+
+Day 20–23: QA & optimization
+- Cross‑browser and responsive testing, performance tuning (images, caching, CDN).
+- Accessibility checks, checkout test orders, security review.
+
+Day 24: Client review & training
+- Walkthrough on staging, collect final signoff and minor change requests, prepare launch checklist.
+
+Day 25: Launch & monitoring
+- Migrate staging to production, finalize DNS, run live test transactions, monitor first 24 hours.
+
+# Acceptance Criteria
+- Staging site fully functional and approved by client.
+- All 8 SKUs live with correct images, variants and inventory.
+- Working checkout with confirmed test payment(s).
+- Analytics and basic tracking firing, newsletter capture tested.
+- Site passes responsive and basic performance targets (reasonable first contentful paint; images optimized).
+- Client has admin access and received training docs.
+
+# Assumptions & Risks
+- You will provide all product assets and credentials promptly. Delays in access or assets will push timeline.
+- Scope limited to 8 SKUs and core features listed; additional features (multi‑currency, subscriptions, advanced shipping rules, custom plugins) will require extra time/cost.
+- Theme license purchase is a client responsibility (or will be reimbursed).
+- Real‑time carrier rates or complex shipping matrices may extend timeline.
+
+# Post‑Launch & Maintenance Recommendations
+- Retain a maintenance plan (monthly): WP core & plugin updates, backups, security monitoring, and image / performance tweaks.
+- 1–2 months of conversion monitoring and small UX iterations (A/B testing subject lines, hero images, CTA copy).
+- Consider adding advanced search (Algolia) and upsell flows after initial launch.
+
+# Next Steps (what we need from you right away)
+- Provide staging hosting/WordPress admin or grant access.
+- Share product CSV or sheet with full SKU details (weights, sizes, pricing, inventory).
+- Confirm payment gateway accounts to be connected (Stripe/PayPal).
+- Supply theme license (or approval to purchase a recommended premium theme).
+- Confirm any shipping rules, tax jurisdictions, and preferred email provider.
+
+If you confirm the above and provide the access/items listed immediately, the 25‑day timeline and mid‑tier approach will be followed as outlined.

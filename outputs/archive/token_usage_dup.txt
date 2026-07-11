@@ -1,0 +1,50 @@
+
+--- NEW RUN ---
+
+Model: gpt-5-mini
+
+Input token: 1849
+
+Output token: 2145
+
+Model: gpt-5.2
+
+Input token: 78
+
+Output token: 1769
+
+Model: gpt-5-mini
+
+Input token: 293
+
+Output token: 286
+
+Model: gpt-5-mini
+
+Input token: 327
+
+Output token: 416
+
+Model: gpt-5-mini
+
+Input token: 361
+
+Output token: 357
+
+Model: gpt-5-mini
+
+Input token: 400
+
+Output token: 432
+
+Model: gpt-5-mini
+
+Input token: 453
+
+Output token: 592
+
+Model: gpt-5-mini
+
+Input token: 471
+
+Output token: 2682

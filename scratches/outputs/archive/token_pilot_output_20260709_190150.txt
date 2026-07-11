@@ -1,0 +1,124 @@
+TOKEN PILOT — PROJECT REQUIREMENTS OUTPUT
+==================================================
+Generated: 2026-07-09 19:01:50
+
+PROJECT IDEA
+--------------------------------------------------
+create a shopping website for shoes
+
+INPUT SLIDERS
+--------------------------------------------------
+Cost (0-5):            1
+Tone (0-5):             1
+Media Richness (0-5):   2
+
+FINAL SUMMARY
+--------------------------------------------------
+# Project Overview
+Build a low-cost, production-ready e-commerce website to sell shoes in India. The site will support a catalog of 500 unique SKUs, track inventory in a database, accept UPI payments, and be optimized for a minimal visual presentation (media richness level 2). Tone for copy and UI will be formal and professional.
+
+# Key Constraints & Preferences
+- Cost level: 1 — low budget / cost-conscious choices.
+- Tone: 1 — formal, professional copy and UI language.
+- Media richness: 2 — primarily text and product imagery (no heavy animations or video); product image galleries with a couple of image sizes per SKU.
+- Geography: Sales and shipping only within India.
+- Payments: UPI-only checkout (user did not pick a gateway provider).
+- Inventory: Centralized database-backed inventory system for all 500 SKUs.
+
+# Assumptions and Recommendations
+- UPI gateway: the user indicated UPI but did not specify a provider. For a low-cost, easy integration in India, I recommend Razorpay (good UPI support, straightforward WooCommerce/WordPress and custom integrations, competitive fees). Cashfree or Paytm are acceptable alternatives; final choice will require merchant KYC and account setup.
+- Platform approach: To keep costs low, use an off-the-shelf e-commerce platform (WooCommerce on WordPress) or a lightweight headless approach if desired by the team. Recommendation: WooCommerce for fastest, lowest-cost delivery and simple admin for non-technical staff.
+- Shipping: no carrier selected. To minimize initial cost, implement PIN-based shipping rate rules (flat-rate, free-over-X, or weight-based) with manual fulfillment. Optionally add courier aggregator (Shiprocket/Delhivery) later for automated tracking and label generation.
+- Traffic and scale: initial volume assumed modest; architecture and hosting chosen accordingly (shared/vps or low-tier cloud instance with MySQL).
+
+# MVP Feature List (must-have)
+- Public storefront
+  - Home / category listing (shoe categories, featured products)
+  - Product listing and filtering: size, brand, price, color, availability
+  - Product detail page: title, price, SKU, short description, 2–4 product images, size availability, size guide, stock indicator
+  - Search (keyword)
+  - Responsive layout for mobile and desktop
+- Cart & Checkout
+  - Cart with quantity and size selection
+  - Checkout flow accepting UPI payments only (redirect or UPI intent) via chosen UPI gateway
+  - Order confirmation page and email notification to buyer and admin
+- Admin / Backoffice
+  - SKU CRUD for 500 products (bulk CSV import/update for initial upload)
+  - Database-backed inventory counts, automatic decrement on paid orders, stock threshold alerts
+  - Order management dashboard: list, status updates (Pending, Paid, Shipped, Delivered, Cancelled), manual marking of shipment details
+  - Basic reporting: sales by day/product, low-stock report, simple export (CSV)
+  - User management for admin roles (admin, fulfilment)
+- Shipping & Fulfillment
+  - Shipping rules by PIN (flat or price-based)
+  - Manual entry of tracking numbers in admin
+  - Option to integrate courier aggregator later
+- Basic legal & operational
+  - Terms & conditions, refund policy, privacy policy pages
+  - GST fields on checkout (if required) and simple invoice generation (PDF)
+
+# Optional / Phase 2 (recommended but not in MVP to keep cost low)
+- Courier aggregator integration for label printing and automated tracking
+- Automated UPI payment callbacks on server (if not handled by gateway plugin)
+- SMS order notifications
+- Customer accounts with order history and address book
+- Advanced filters, lookbooks, or marketing banners
+- Promotional coupon engine and basic loyalty creds
+
+# Technical Stack Recommendation (low-cost)
+- Frontend / Platform: WordPress + WooCommerce (minimal theme, mobile-responsive)
+- Database: MySQL (built-in with hosting)
+- Payment gateway: Razorpay UPI integration (WooCommerce plugin or API)
+- Hosting: Low-cost managed WordPress hosting or VPS (e.g., DigitalOcean droplet or shared hosting) with SSL (Let’s Encrypt)
+- Images served via CDN optional (use low-cost CDN only if traffic grows)
+- Backup: Scheduled backups via host or plugin (external storage)
+- Email: SMTP provider (SendGrid/Mailgun) or host SMTP for transactional emails
+
+# Security & Compliance
+- SSL/TLS mandatory for all pages and checkout
+- Merchant KYC and compliance with gateway (Razorpay/Cashfree/PayTM)
+- Secure storage of customer data (do not store UPI credentials; use gateway tokenization)
+- Regular backups and at-rest database encryption if possible
+- Basic GDPR-style privacy measures for user data (even though India-based)
+
+# Design & Media Guidelines (Media richness level 2)
+- Clean, minimal layouts with formal typography and restrained color palette
+- Product image requirements: 2–4 images per SKU (1 hero / 1–3 supporting). Recommended sizes: 800–1200px longest edge.
+- No product videos in MVP; optional later.
+- Lightweight hero banner on home page; focus on product tiles and clear CTAs.
+- Accessibility: usable with keyboard and screen readers; high-contrast CTA buttons.
+
+# Performance & Scalability
+- Optimize images and enable caching (page and object caching)
+- Plan hosting tier for expected orders; can scale up hosting as traffic grows
+- Database designed for 500 SKUs and modest traffic; indexing on SKU and order tables
+
+# Deployment, Timeline & Deliverables (low-cost, lean)
+- Preparation (1 week): domain, merchant account setup (gateway KYC), hosting provision, initial data and image collection (product CSV + images).
+- Development (2–4 weeks):
+  - Install WordPress + WooCommerce, theme setup, UPI gateway integration, database configuration, product import, admin workflows, testing.
+- Testing & launch (1 week): QA, payment test transactions, address/shipping tests, security checks, DNS flip.
+- Total estimated calendar time: 4–6 weeks.
+- Deliverables: live website, admin login, deployment guide, simple user manual for product and order management, backup configuration.
+- Estimated budget (ballpark, aligned to Cost level 1): USD 1,000–3,000 (depends on developer rates, hosting choice, and whether you supply product images and CSV). Keeping complexity minimal keeps cost near the low end.
+
+# Acceptance Criteria
+- 500 SKUs imported and visible with correct inventory counts.
+- Customers in India can purchase via UPI with successful payment flow and receive email confirmations.
+- Admin can view and update orders, enter tracking numbers, and manage inventory.
+- Shipping rules applied by PIN and functioning at checkout.
+- Site responsive and usable on mobile with acceptable load times (<3s initial on low traffic).
+
+# Next Steps / Items you must provide before work begins
+- Confirm UPI gateway provider (recommended: Razorpay) and supply merchant account or agree to assistance with KYC setup.
+- Product data CSV for 500 SKUs including: SKU, title, description, price, size variants, stock level, weight (if needed), category, image filenames.
+- Product images (2–4 per SKU) organized and named to match CSV.
+- Shipping policy and any PIN-based rules or preferred courier arrangements.
+- Domain name and hosting account credentials (or permission to purchase hosting).
+- Branding assets: logo, primary/secondary colors, preferred fonts, and a short brand description for copy.
+
+# Risks & Notes
+- UPI-only payments limit customer payment choices; some customers may prefer cards/EMI/COD. Consider adding more methods later.
+- KYC for gateway can delay go-live if merchant documents are not ready.
+- Courier integration and automated label printing usually add fees (aggregators) and can be deferred to keep initial costs low.
+
+If you confirm the UPI gateway (or want me to proceed with the recommended Razorpay), and provide product CSV/images and hosting details, I can produce a detailed work plan and an itemized low-cost quote.

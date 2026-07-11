@@ -1,0 +1,125 @@
+TOKEN PILOT — PROJECT REQUIREMENTS OUTPUT
+==================================================
+Generated: 2026-07-10 01:20:58
+
+PROJECT IDEA
+--------------------------------------------------
+I want generate a lawfirm website
+
+INPUT SLIDERS
+--------------------------------------------------
+Cost (0-5):            2
+Tone (0-5):             4
+Media Richness (0-5):   3
+
+FINAL SUMMARY
+--------------------------------------------------
+# Project Brief — ABC INDIA (Tax Firm Website)
+
+## Project overview
+Create a clean, mobile-first website for ABC INDIA, a tax-focused law/consultancy firm serving individual taxpayers across India. The site will be approachable and slightly playful in tone (Tone: 4/5), visually engaging but not overly heavy (Media richness: 3/5). The build should be cost-conscious (Cost level: 2/5) using template-driven, maintainable technology to keep time and expense down.
+
+## Primary goals
+- Convert visitors into booked appointments and contact enquiries (primary conversions).
+- Clearly communicate services for individual taxpayers (ITR filing, tax planning, refunds, notices, compliance guidance).
+- Build trust with approachable copy, team bios, FAQs and a professional but friendly brand feel.
+- Lightweight content marketing (blog/resources) to capture organic search for common tax queries.
+
+## Target audience
+- Individual taxpayers across India: salaried employees, freelancers, small investors, senior citizens, and NRIs seeking individual tax assistance.
+
+## Core pages & content structure
+- Homepage: hero with clear CTA (Book Appointment / Contact), 3–4 quick service highlights, trust signals (years/clients/testimonials), quick contact widget.
+- About / Our Story: short playful bio of ABC INDIA + mission + values.
+- Services (single page with anchor sections or separate small pages): ITR Filing, Tax Refunds, Notice Response, Tax Planning, Special services for NRIs/retirees as relevant.
+- Team: short bios + photos with friendly tone and clear credentials (degrees/years).
+- Book Appointment: calendar-driven booking UI with available slots.
+- Contact: form + phone + email + office address + map.
+- FAQ / Resources: concise, high-value Q&A for common taxpayer issues.
+- Blog/Tax Tips: occasional posts for SEO (monthly or bi-weekly recommended).
+- Legal pages: Terms of Use, Privacy Policy, Disclaimer ("not legal advice" clause) — essential for a tax/legal site.
+
+## Required features (as requested)
+- Contact form: name, email, phone, message, preferred contact time; anti-spam (reCAPTCHA), server-side validation, and success tracking.
+- Online appointment booking: calendar booking with time zone handling for India, email confirmations, Google Calendar sync, reschedule/cancel workflow, automated reminders (email and optional SMS).
+- Basic SEO and analytics: on-page SEO, structured data (LocalBusiness/Lawyer schema), Google Analytics 4 + Google Search Console setup, conversion/event tracking for form submissions and bookings.
+- Responsive design for phones and tablets.
+
+## Suggested optional (low-cost) enhancements
+- Short explainer hero animation or infographic about "How ITR filing with ABC INDIA works" (lightweight Lottie or SVG).
+- Downloadable checklist/PDF (lead magnet) for first-time filers (gated behind a simple form).
+- Testimonials (text + initials) or anonymized case examples to build trust.
+
+## Design & tone
+- Tone: Friendly and slightly playful — clear language, light humor in microcopy, but professional in legal/fee statements.
+- Visuals: Moderate richness — hero image or illustration, team photos, icons, simple infographics for tax steps.
+- Colors & branding: Use client-supplied logo and palette if available; otherwise recommend a trustworthy palette (deep blue/teal + warm accent).
+- Accessibility: Basic WCAG contrast and alt text, keyboard navigable forms.
+
+## Technology & implementation approach (cost-conscious)
+- Recommended platform: WordPress with a lightweight theme (e.g., GeneratePress/Astra) + page builder (Elementor or block editor) OR a website-builder like Wix/Squarespace if the client prefers DIY.
+- Appointment plugin: Bookly / Amelia / Calendly embed (pro) with Google Calendar sync. For low cost, Calendly or a free Bookly lite + payment later.
+- Contact form: WPForms / Gravity Forms / Contact Form 7.
+- Hosting: affordable managed/shared hosting (SiteGround, Bluehost, or Cloudways entry-tier) with free SSL.
+- Backups & security: plugin-based backups (UpdraftPlus) + basic firewall (Wordfence or hosting provider options).
+- Deliver a staging environment for review.
+
+## SEO & marketing basics
+- Keyword focus examples: "income tax filing India", "tax consultant for salaried employees India", "file ITR help India".
+- Local visibility: Create/claim Google Business Profile for ABC INDIA (even if nationwide, helps local discovery).
+- On-page SEO: meta tags, H1 hierarchy, schema markup for LocalBusiness and Attorney/LegalService where appropriate.
+- Content plan: 1–2 pillar blog posts (e.g., "How to file ITR in India — step-by-step") + monthly tips.
+
+## Security, privacy & compliance
+- SSL mandatory.
+- Privacy Policy and cookie notice; disclose data handling for appointment forms and storage.
+- Client confidentiality note and secure handling of any uploaded documents (recommend secure email or client portal later).
+- Recommend simple data retention policy and deletion procedures.
+
+## Analytics & reporting
+- Setup GA4, Search Console, and conversion tracking for bookings/forms.
+- Optional monthly summary email/report (traffic, leads, top pages).
+
+## Deliverables
+- Sitemap and wireframes (desktop + mobile).
+- Designed homepage + 5 supporting pages (About, Services, Team, Book Appointment, Contact) and blog template.
+- Appointment & contact form integrations, basic on-page SEO, GA4 & Search Console setup.
+- Launch on client’s domain and hosting; 1 round of post-launch fixes.
+- Basic admin handover guide (how to update pages, manage bookings).
+- Optional 1–3 month maintenance package (updates, backups, minor changes) as add-on.
+
+## Timeline (typical for cost-level 2 / template-based)
+- Discovery & content gathering: 3–5 days
+- Design + wireframes: 4–7 days
+- Development & integrations: 7–10 days
+- Testing, client review & revisions: 3–5 days
+- Launch: 1–2 days
+Total: ~3–5 weeks
+
+## Budget guidance (approximate, low-cost approach)
+- Template-based WordPress or Wix build: estimated range USD 600–1,800 (or equivalent INR ~50k–1.5L) depending on exact feature choices and number of revisions.
+- Lower end uses a builder + simple plugin integrations; higher end includes premium appointment plugin, custom graphics, more content writing.
+(We can refine the estimate if you prefer specific providers or want an exact quote.)
+
+## Content & assets needed from ABC INDIA
+- Logo (vector) and brand colors (if any).
+- Firm tagline and 2–3 sentence mission statement.
+- Short bios (100–200 words) and headshots for team.
+- Service descriptions (50–150 words each) or bullets for each offering.
+- Contact details (phone, email, office address) and preferred booking hours.
+- Any testimonials or client quotes (if available).
+- Example documents or downloadable checklists (if desired).
+- Preferred domain/hosting login (or we can recommend options).
+
+## Risks & considerations
+- Legal/regulatory sensitivity of tax advice — include clear disclaimers and avoid giving specific legal advice on the site.
+- If accepting documents or sensitive personal data via forms, plan for secure transfer and storage; consider a secure client portal later.
+- Testimonials or case studies should be used only with permission and anonymized if needed.
+
+## Next steps (recommended)
+- Approve approach and pick platform preference (WordPress vs Wix/Squarespace).
+- Provide branding assets and content listed above (or request content-writing add-on).
+- Decide whether to include SMS reminders (adds recurring cost) and whether to buy a premium appointment plugin.
+- Confirm launch deadline and any marketing priorities.
+
+If you want, I can now draft a suggested sitemap and homepage wireframe copy in the same playful tone to review — or provide a two-option pricing breakdown (basic vs. enhanced).

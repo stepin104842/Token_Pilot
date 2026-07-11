@@ -1,0 +1,42 @@
+
+Model: gpt-5-mini
+
+Input token: 292
+
+Output token: 289
+
+Model: gpt-5-mini
+
+Input token: 288
+
+Output token: 417
+
+Model: gpt-5-mini
+
+Input token: 322
+
+Output token: 485
+
+Model: gpt-5-mini
+
+Input token: 360
+
+Output token: 345
+
+Model: gpt-5-mini
+
+Input token: 386
+
+Output token: 480
+
+Model: gpt-5-mini
+
+Input token: 419
+
+Output token: 491
+
+Model: gpt-5-mini
+
+Input token: 463
+
+Output token: 2252

@@ -1,0 +1,124 @@
+TOKEN PILOT — PROJECT REQUIREMENTS OUTPUT
+==================================================
+Generated: 2026-07-09 23:55:16
+
+PROJECT IDEA
+--------------------------------------------------
+Build me a landing page for my bakery
+
+INPUT SLIDERS
+--------------------------------------------------
+Cost (0-5):            1
+Tone (0-5):             1
+Media Richness (0-5):   4
+
+FINAL SUMMARY
+--------------------------------------------------
+# Project Overview
+Build a clean, professional landing page / small online storefront for "apoorva bakery" focused on driving online orders (both pickup and delivery) with card payments. The site will be highly visual (use your provided high-resolution photos and logo), formal in tone, and optimized for low build & hosting cost using off‑the‑shelf components and minimal custom development.
+
+# Primary Goals
+- Convert visitors to paying customers via online ordering (primary CTA: Place order / Order now).
+- Clearly present menu/products with appetizing images.
+- Support both pickup and delivery options with online card payments at checkout.
+- Make order management simple for bakery staff with low-cost operational workflow.
+
+# Target audience
+Local customers seeking bakery items for immediate pickup or local delivery (single-store/local radius). Mobile-first shoppers but fully responsive for desktop.
+
+# Key Features (minimum viable scope given low-cost constraint)
+- Single landing/marketing homepage with hero, featured items, and Order Now CTA.
+- Product catalog (grid) with product pages or quick-add modals: image, description, price, variants (size/quantity), and add-to-cart.
+- Cart and secure online checkout accepting card payments (Stripe recommended).
+- Options at checkout: Pickup (select time slot) or Delivery (enter address + choose delivery window).
+- Simple scheduling and order cutoff rules (e.g., same-day orders before X PM).
+- Order confirmation emails (and optional SMS as an add-on).
+- Admin order list (web dashboard or Google Sheets / Airtable integration) so staff can view and mark orders as fulfilled.
+- Bakery info section: hours, address, phone, map, social links.
+- FAQ, dietary/allergen notes, and simple contact form.
+- Basic SEO (meta tags, page titles), Google Analytics, and Google/Bing indexing.
+- Responsive image optimization and lightbox/gallery for product photography.
+
+# Visual & Branding
+- Use your supplied high-resolution photos and logo as primary imagery.
+- Propose a simple, cost-effective brand palette and typography consistent with your logo if a full brand spec isn't provided. Formal, clean look (muted accents, easy-to-read serif or sans-serif).
+- Gallery/hero with prominent product photography; product cards with large thumbnails and subtle hover effects.
+- Media richness level 4: emphasize photography, minimal animation, no heavy video unless you supply short clips and budget allows.
+
+# Technical approach & recommended stack (low-cost, maintainable)
+Primary (recommended, lowest cost with required features):
+- Static site (Next.js or Eleventy) deployed to Vercel or Netlify.
+- Payments & checkout: Stripe Checkout or Stripe Payment Links (PCI-compliant, minimal backend).
+- Order intake: serverless function (Netlify Functions / Vercel Serverless) to receive checkout/webhook and push order to Airtable or Google Sheets for staff.
+- Content and product list stored in a simple CMS or spreadsheet (Airtable/GSheets) for easy updates.
+- Email notifications via SendGrid/Mailgun or transactional email via Stripe/Airtable integration.
+- Optional SMS via Twilio (extra cost).
+
+Alternate low-code options (if you prefer no custom dev):
+- Shopify Basic (monthly fee) or Squarespace Commerce (monthly fee) — faster setup but higher ongoing cost.
+- Snipcart + Stripe on a static site (middle-ground).
+
+# Checkout & Order Flow Details
+- Product selection → Cart → Checkout (Stripe hosted/embedded) → Choose fulfillment: Pickup (select date/time) or Delivery (enter address + select delivery slot).
+- Delivery fee options: flat fee or zones (if local area small, start with flat fee to reduce complexity).
+- Order cutoff and lead time: configurable (e.g., require orders 2 hours before desired pickup/delivery).
+- Taxes: collect sales tax where applicable (must provide rates).
+- Confirmation: immediate email with order summary and estimated pickup/delivery time. Admin receives order notification.
+
+# Admin / Operations
+- Simple order dashboard (Airtable or Google Sheet) with columns: order ID, customer name, contact, items, total, payment status, fulfillment type/time, notes, status (new/in progress/ready/completed).
+- Training session (30–60 minutes) to show how to manage orders and update product/prices.
+- Documentation: short runbook for order handling and changing menu items.
+
+# Deliverables
+- Fully functional landing + storefront live at your chosen domain.
+- Product catalog up to an agreed number (suggest up to 30 SKUs for base scope).
+- Stripe integration for card payments and webhook handling.
+- Order admin workflow (Airtable/Sheet) and email notifications.
+- Responsive, image-optimized product galleries and hero.
+- Basic SEO & analytics setup.
+- 1 round of design revisions and 1 round of functional testing.
+- Handoff files and 30 days of post-launch bug-fix support.
+
+# Timeline (estimate for low-cost approach)
+- Discovery & assets collection: 2–3 days (you provide final images, logo, product list/prices, delivery area and hours).
+- Build & integration: 7–10 business days.
+- Testing & revisions: 3 days.
+- Total: ~2–3 weeks from start, assuming no scope creep and timely asset delivery.
+
+# Client responsibilities (required to proceed)
+- Provide high-resolution photos, logo, preferred fonts/colors (you indicated you have these).
+- Final product list with descriptions, prices, variant details (sizes/weights), and SKU identifiers.
+- Delivery details: service area (radius or postcode list), delivery fee policy, delivery windows, order cutoff times.
+- Business information: hours, address, phone, tax rates, bank/Stripe account details or permission to create Stripe account.
+- Access to domain registrar (or permission to set DNS) for publishing.
+
+# Assumptions & exclusions
+- Assumes single physical bakery location and local delivery only; multi-location or complex delivery routing is out of scope.
+- No loyalty, subscription, or advanced POS integration included in base cost.
+- SMS notifications, custom mobile app, or on-site POS hardware integrations are extra.
+- Inventory sync beyond manual adjustments is excluded unless specified.
+
+# Acceptance criteria
+- Live site accessible at your domain with working product browsing, cart, and Stripe-based checkout.
+- Ability to accept and view orders via chosen admin tool and receive email confirmations.
+- Images load responsively and product pages reflect provided content.
+- Admin has basic training and documentation.
+
+# Success metrics
+- Online order conversion rate (visitors → orders).
+- Average order value.
+- Time from order placement to fulfillment (operational metric).
+- Bounce rate on the landing page.
+
+# Estimated cost considerations (low-cost tier guidance)
+- One-time build using recommended stack (static site + Stripe + Airtable): minimal development hours and low hosting fees (could be completed cost-effectively given Cost level 1).
+- Ongoing costs: Stripe transaction fees, hosting (Vercel/Netlify free tier may suffice), Airtable/GSheet (free/low tier), domain, optional SMS provider.
+- If you prefer a hosted ecommerce platform (Shopify/Squarespace) expect higher monthly fees but faster setup.
+
+# Next steps (to start)
+- Confirm acceptance of the proposed approach (static site + Stripe + Airtable) or indicate preferred platform (Shopify/Squarespace).
+- Provide final assets and product list (see Client responsibilities).
+- Provide delivery area details and tax information.
+
+If you confirm the technical approach and provide the listed assets, I will proceed to prepare a scoped task list and a simple estimate for the build.

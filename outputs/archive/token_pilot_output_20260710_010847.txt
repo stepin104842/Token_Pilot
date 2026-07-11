@@ -1,0 +1,122 @@
+TOKEN PILOT — PROJECT REQUIREMENTS OUTPUT
+==================================================
+Generated: 2026-07-10 01:08:47
+
+PROJECT IDEA
+--------------------------------------------------
+bakery website
+
+INPUT SLIDERS
+--------------------------------------------------
+Cost (0-5):            1
+Tone (0-5):             1
+Media Richness (0-5):   4
+
+FINAL SUMMARY
+--------------------------------------------------
+# Project Overview
+A lightweight, mobile-first bakery website with online ordering for pickup and online payment. The site will showcase four distinct bakery items (no inventory tracking required), present a clean and formal brand voice, and be visually rich (high-quality photos, product imagery, and simple visual accents). The solution will prioritize a low cost (Cost level 1) and rapid delivery while providing a reliable order flow for customers to select items, choose a pickup time, pay online, and receive confirmation.
+
+# Primary Goals
+- Enable customers to browse 4 SKUs and place paid pickup orders online.
+- Keep development and ongoing costs low.
+- Present a formal, trustworthy tone in copy and UI.
+- Deliver a visually appealing site (media richness level 4) using supplied photos and simple visual design.
+- Provide an easy-to-use admin/order dashboard for staff to manage incoming pickup orders.
+
+# Constraints & Key Decisions
+- Cost level: 1 (minimize custom development and recurring fees where possible).
+- Tone: Formal (professional, clear, polite).
+- Media richness: High visuals — product photos, hero image, optional gallery.
+- Ordering model: Pickup only, pay online at checkout.
+- Inventory tracking: Not required. Items may be listed as “always available” or flagged manually if unavailable.
+
+# Recommended Technical Approach (low-cost)
+Primary recommended stack (lowest friction, lowest ongoing cost):
+- Platform: Square Online (free tier for basic e-commerce + pickup), or Shopify Starter/Basic if you prefer Shopify’s ecosystem. Square is recommended if you have/expect in-person sales or use Square POS.
+- Payments: Square Payments (via Square Online) or Shopify Payments / Stripe depending on platform choice.
+- Hosting & SSL: Included with chosen platform.
+- Admin: Platform’s built-in order dashboard to view and mark orders as ready/picked up.
+
+Alternate low-cost option:
+- WordPress + WooCommerce + Stripe + a simple pickup plugin — viable but usually involves more setup and potential plugin costs; use only if you need full control or custom content later.
+
+# Core Features & Functionality
+- Homepage with hero, short intro, hours, and “Order for Pickup” CTA.
+- Product/Menu page listing the 4 SKUs with:
+  - Photo, short description, price.
+  - Add-to-cart controls and optional modifiers (e.g., size or notes) if needed.
+- Simple cart & checkout:
+  - Pickup option preselected (no shipping).
+  - Pickup time selector with configurable rules (see defaults below).
+  - Online payment via chosen processor.
+  - Order confirmation page + email receipt containing order details, pickup time, order number, store address and contact.
+- Admin order flow:
+  - Dashboard for new orders, ability to change status (Received → Preparing → Ready → Picked up).
+  - Email/SMS notifications support (if available on platform).
+- Contact & Location page with opening hours and embedded map.
+- Basic pages: About, Menu, FAQ (pickup policies), Terms & Privacy.
+- Visual elements: product gallery, hero photography, simple brand color scheme and typography.
+
+# Pickup Scheduling — recommended defaults
+Because pickup scheduling details weren’t specified, propose defaults to keep workflow predictable:
+- Minimum lead time: 2 hours (prevent immediate orders that can’t be fulfilled).
+- Pickup windows: 15–30 minute slots (configurable).
+- Same-day pickup: Allowed up to store close time minus minimum lead time.
+- Option to disable scheduling and use “pickup anytime during open hours” if you prefer less complexity.
+
+# User Flow (Customer)
+1. Arrive at homepage → click Order for Pickup.
+2. Browse 4 items, add choices to cart (optionally leave notes).
+3. Checkout: enter name, phone, email; select pickup time; pay online.
+4. Receive on-screen confirmation and confirmation email (with order number and pickup instructions).
+5. Customer arrives at pickup time and presents order number/confirmation.
+
+# Admin Flow (Bakery Staff)
+1. New order appears in platform dashboard and (optionally) via email/SMS alert.
+2. Staff change order status as they prepare.
+3. When order is ready, mark as “Ready” (platform may notify customer).
+4. When customer arrives, mark as “Picked up”.
+
+# Content & Assets Required from Client
+- High-quality photos for each of the 4 SKUs (recommended: 1200px wide, good lighting).
+- Store logo (transparent PNG or SVG if available).
+- Product names, short descriptions, prices, and any available modifiers (allergens, custom notes).
+- Store address, opening hours, phone number, contact email.
+- Pickup policy (e.g., cancellation policy, lead time acceptance).
+- Business tax settings and preferred payment method (Square/Stripe/Shopify).
+- Preferred pickup scheduling rules (confirm or accept recommended defaults).
+
+# Deliverables
+- Design: responsive UI mockups for homepage, menu/product page, checkout, confirmation.
+- Development: configured site on chosen low-cost platform with products, checkout, pickup scheduling, notifications.
+- Admin setup: order workflow and basic staff training guide (1–2 page PDF and 30-minute virtual walkthrough).
+- Launch: DNS configuration and go-live.
+- Basic analytics: Google Analytics setup and installation.
+
+# Timeline (typical, low-cost)
+- Discovery & assets gathering: 1–3 days (client dependant).
+- Design & product setup: 2–4 days.
+- Development & integration: 2–4 days.
+- Testing, training, launch: 1–2 days.
+Total: approximately 1–2 weeks if assets are provided quickly.
+
+# Estimated Cost Guidance (low-cost orientation)
+- DIY on Square Online/Shopify: ~$0–$50 initial (platform/negligible setup), ongoing transaction fees per sale.
+- Contractor-led setup (recommended if you want it done quickly and correctly): typical one-time fee range for a minimal build: $400–$1,200 depending on region and hourly rates, plus platform transaction fees. Keep scope small to remain at the low-cost tier.
+
+# Post-launch & Maintenance
+- Weekly order monitoring by staff (no automated inventory).
+- Optional add-ons (extra cost): SMS notifications, custom pickup slot rules, subscription ordering, additional product photography, or printed pickup slips integration.
+
+# Risks & Assumptions
+- Assumes client will supply product photos and branding assets. If not supplied, low-cost stock or minimal photography can be used at extra time/cost.
+- No inventory tracking — the client must manually mark items unavailable or pause products if needed.
+- Payment processing fees and platform subscription fees are separate from development costs.
+
+# Next Steps
+- Provide product photos, product names/descriptions/prices, store contact info, and confirm acceptance of the recommended pickup scheduling defaults.
+- Choose preferred platform: Square Online (recommended) or Shopify Starter/Basic.
+- Confirm if you want the optional staff training walkthrough included.
+
+If you confirm the asset availability and platform choice, I will prepare a short project plan with milestones and a firm cost quote tailored to the chosen platform.

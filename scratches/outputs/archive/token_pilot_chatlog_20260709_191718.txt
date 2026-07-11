@@ -1,0 +1,24 @@
+TOKEN PILOT — CHAT LOG (PROMPT + FOLLOW-UP Q&A)
+==================================================
+Generated: 2026-07-09 19:17:18
+
+ORIGINAL PROMPT
+--------------------------------------------------
+create a shopping website for shoes
+
+FOLLOW-UP CONVERSATION
+--------------------------------------------------
+Q1: Will this site sell only your own shoe products (single-brand/store) or do you want a multi-seller marketplace?
+A1: online multi seller
+
+Q2: Which countries/regions will you launch in, and which currencies and languages should the site support at launch?
+A2: in india
+
+Q3: Do you want native mobile apps (iOS/Android) at launch or a responsive website only?
+A3: only webiste
+
+Q4: Which payment methods should the site accept at launch (e.g., UPI, credit/debit cards, netbanking, wallets, cash-on-delivery)?
+A4: only UPI
+
+Q5: Should sellers be able to self-register and list immediately, or do you require manual approval and KYC before they can sell?
+A5: self register

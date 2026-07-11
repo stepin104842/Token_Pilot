@@ -1,0 +1,155 @@
+TOKEN PILOT — PROJECT REQUIREMENTS OUTPUT
+==================================================
+Generated: 2026-07-09 19:17:18
+
+PROJECT IDEA
+--------------------------------------------------
+create a shopping website for shoes
+
+INPUT SLIDERS
+--------------------------------------------------
+Cost (0-5):            1
+Tone (0-5):             2
+Media Richness (0-5):   3
+
+FINAL SUMMARY
+--------------------------------------------------
+# Project overview
+Create a low-cost (Cost level 1) responsive web-only multi-seller e-commerce marketplace for shoes, launching in India, using UPI as the sole payment method. Sellers may self-register and list products immediately. The product tone should be slightly informal (Tone 2) with a moderately visual experience (Media Richness 3): clear product photography, carousels and promotional banners but no heavy video features at launch.
+
+# Primary goals (MVP)
+- Allow buyers to browse, search and filter shoes by category, gender, size, brand, price, color, and seller.
+- Allow sellers to self-register, create and manage listings (images, sizes, SKUs, stock), and receive UPI payments.
+- Support UPI payments at checkout with reliable payment confirmation and refunds.
+- Basic admin portal to manage catalog, sellers, orders, disputes and platform settings.
+- Lightweight, low-cost, fast time-to-market implementation.
+
+# Target audience & geography
+- India only at launch.
+- Prices displayed in INR. Language: English (India) initially; UI text in simple, slightly informal tone.
+- Mobile-first responsive web design (no native apps at launch).
+
+# Core user roles & flows
+- Buyer:
+  - Browse categories, search, filter, sort.
+  - View product detail (gallery, sizes, description, seller info, return policy).
+  - Add to cart, checkout with UPI, receive order confirmation.
+  - Track order status and open disputes/returns.
+  - Rate & review purchases.
+- Seller:
+  - Self-register via email/phone with OTP verification, create profile (store name, address, GSTIN optional).
+  - List products with images, price, sizes, inventory, shipping options.
+  - Manage orders (accept/fulfill), print packing slips, update shipment status.
+  - View sales dashboard, payouts and ratings.
+- Admin:
+  - Approve or suspend sellers (optional manual override), manage categories, view orders, process refunds/disputes, set commission rate, access basic analytics.
+
+# Payment & finance model
+- Payment method: UPI only.
+- Recommended approach: use a payment gateway that supports UPI + marketplace split payments (e.g., Razorpay Marketplace/Cashfree Payouts) to enable automated commission splits and easier refunds. Direct peer-to-peer UPI without a gateway risks difficulties for commission collection and reconciliation.
+- Payout model: Commission-based (platform keeps configurable % per order) with scheduled payouts to sellers (daily/weekly) via gateway payouts or bank transfers.
+- Invoices: generate GST-compliant invoices; allow sellers to enter GSTIN for compliance (platform can display it on invoices but avoid assuming tax handling responsibility).
+
+# Shipping, fulfillment & returns
+- MVP: sellers manage shipping themselves (self-fulfillment). Provide ability to input courier/tracking number and mark shipped/delivered.
+- Recommend partner integrations later (ShipRocket, Delhivery) once volume justifies.
+- Returns & refunds: basic policy supported via admin/seller workflows with buyer return requests. Refunds processed back to the buyer via UPI or via gateway-managed refund flows.
+
+# Security & compliance
+- OTP phone verification at sign-up; email verification.
+- HTTPS everywhere, secure password storage (bcrypt).
+- Basic rate limiting and monitoring to prevent spam registrations.
+- Data privacy: store minimal PII, publish a privacy policy and terms of use.
+- PCI: since UPI via gateway, ensure gateway-compliant integration; platform should not store payment credentials.
+
+# Fraud & trust controls
+- Limit immediate listing privileges if abuse detected (e.g., cap number of initial listings until some sales).
+- Seller rating & reviews, cancellation metrics, and admin suspension functionality.
+- Basic automated checks: verify phone and email; flag suspicious activity (many listings from same IP, repeated failed attempts).
+
+# UX / UI scope (Media richness 3)
+- Home page with featured sellers and seasonal banners.
+- Category pages with grid of product cards (image, price, seller, rating).
+- Product detail pages with image carousel, size selector, stock indicator, seller info and delivery estimate.
+- Simple cart and checkout page with UPI payment flow (UPI deep link/QR/intent via gateway).
+- Seller dashboard: product list, order list, simple analytics (sales, orders, returns).
+- Admin dashboard: seller management, order list, content management for categories/promotions.
+- Image guidelines and light image editor (resize/crop) for sellers.
+
+# Technical approach (cost-conscious)
+Two recommended paths — pick one based on priorities:
+
+A) Very low-cost, fastest-to-market (recommended for Cost 1)
+- Use WordPress + WooCommerce + Dokan (multi-vendor plugin) + a UPI-enabled payment gateway plugin (Razorpay/Cashfree).
+- Pros: minimal dev cost, many built-in marketplace features, plugins for seller dashboards and UPI, fast deployment.
+- Cons: less flexible long-term, scaling/maintenance trade-offs.
+
+B) Lightweight custom stack (recommended if you want cleaner future migration but still low-cost)
+- Frontend: React/Next.js (server-side rendering for SEO).
+- Backend: Node.js + Express or Next.js API routes.
+- Database: PostgreSQL.
+- Payment: Razorpay/Cashfree marketplace APIs for UPI and split settlement.
+- Hosting: VPS or low-tier managed instances (DigitalOcean Droplet, AWS Lightsail) to keep cost down.
+- Pros: cleaner architecture, easier to customize and scale.
+- Cons: higher initial dev time/cost than WP option.
+
+# MVP feature list (deliverables)
+- Public site: home, categories, search, product pages, user account.
+- Cart & UPI-only checkout with success/failure handling.
+- Seller self-registration + OTP verification + product listing UI.
+- Seller order management and simple payout tracking.
+- Admin panel: manage sellers/products/orders, configure commission %.
+- Basic review & rating system.
+- Email/SMS notifications for key events (order placed, shipped, payout).
+- Logging and basic analytics (orders per day, sales by seller).
+
+# Exclusions for MVP (defer to later)
+- Native mobile apps.
+- Advanced courier integrations and automated pickup scheduling.
+- Sophisticated fraud detection/machine learning.
+- Advanced promotions engine and recommendation system.
+- Video content and heavy media features.
+
+# Roadmap & timeline (approximate, low-cost execution)
+- Option A (WP/WooCommerce/Dokan): 3–6 weeks
+  - Week 1: Requirements finalization, hosting setup, plugin selection and basic theme.
+  - Week 2–3: Seller flows, product listing, UPI gateway integration, cart/checkout.
+  - Week 4: Admin features, notifications, testing.
+  - Week 5–6: Buffer, bugfixes, launch.
+- Option B (custom): 8–12 weeks
+  - Sprint-based delivery: wireframes -> frontend -> backend -> payment integration -> testing -> launch.
+
+# Team & rough cost guidance (Cost level 1 = very budget-aware)
+- Small core team:
+  - 1 Full-stack dev (or 1 frontend + 1 backend part-time) for Option A or B.
+  - 1 UI/UX designer (part-time, templates can reduce cost).
+  - 1 QA/test (part-time).
+  - 1 PM (part-time).
+- If using Option A (WP + Dokan) total development cost will be significantly lower (use of paid plugins/themes + gateway fees). Option B requires more dev time and is costlier.
+
+# KPIs / Acceptance criteria for launch
+- Successful UPI payment flow with confirmations in 95%+ of test transactions.
+- Buyers can complete end-to-end purchase and receive order confirmation and tracking link.
+- Sellers can self-register, list at least one product and receive at least one order.
+- Admin can view/manage sellers and orders.
+- Page load time under ~3s on 4G mobile networks (optimizations for images).
+
+# Operations & maintenance
+- Monitoring: basic uptime and error monitoring (UptimeRobot, Sentry).
+- Backups: nightly DB backups.
+- Support: email + simple ticketing system; SLA for critical outages.
+- Ongoing costs: hosting, domain, SSL, plugin/subscription fees, payment gateway charges (UPI transaction fees and service charges where applicable).
+
+# Risks & recommendations
+- UPI-only limits buyers who prefer cards/wallets; clarify in communications why UPI-only (simplicity, cost) and consider adding other methods as growth occurs.
+- Marketplace commission collection requires split-payment support—use a gateway that supports marketplace split payouts to avoid reconciliation complexity.
+- Self-registration creates risk of low-quality/illicit listings—implement minimal checks (phone OTP, listing limits) and clear TOS with quick manual suspension capability.
+- Start with a narrow, curated category structure (men/women/kids → sneakers/formals/casual) to simplify navigation and moderation.
+
+# Next steps (recommended immediate actions)
+- Confirm whether you prefer Option A (fast, cheapest) or Option B (custom, more flexible).
+- Define commission rate and payout frequency.
+- Prepare logo, sample product images and a short seller onboarding guide.
+- Choose a payment gateway (Razorpay/Cashfree recommended) and open merchant account for UPI marketplace flows.
+
+If you want, I can now produce a concise MVP feature checklist and implementation plan tailored to either the WordPress/Dokan approach or the custom-stack approach — tell me which approach you prefer.
